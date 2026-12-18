@@ -107,6 +107,8 @@ A piecewise-linear ramp input ranging approximately from 92.8 mV to 3.289 V was 
 
 The simulation successfully produced all 16 digital output codes, from `0000` to `1111`, in the correct sequence without missing or repeated codes.
 
+![Ramp Input Response](Images/ramp_Response.jpeg)
+
 ### 6.2 Sinusoidal Input Response
 
 A full-scale sinusoidal input with:
